@@ -1,0 +1,4 @@
+dados_processados/
+dados_extraidos/
+*.csv
+**/.ipynb_checkpoints/
